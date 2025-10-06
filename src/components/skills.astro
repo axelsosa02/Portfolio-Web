@@ -1,0 +1,73 @@
+---
+import SkillsCard from "./skillsCard.astro"
+interface Props {
+    data:{
+        title:string;
+    }
+}
+
+const {data} = Astro.props;
+---
+
+<section class="esconder flex flex-col md:flex my-30 items-center xl:items-start md:h-[20rem] justify-center max-w-[1280px] mx-auto" data-threshold="0.8">
+    <h2 class="text-blue-600 font-bold text-4xl md:text-5xl py-6 ">{data.title}</h2>
+    <div class="grid grid-cols-2 mx-auto md:grid-cols-3 lg:grid-cols-6 content-center gap-4 lg:gap-0 text-white/70">
+        <SkillsCard
+            skillTitle="Languages"
+            skills={[
+                {name:"JavaScript", iconUrl:"logos:javascript"},
+            ]}
+        />
+        <SkillsCard
+            skillTitle="Fronted"
+            skills={[
+                {name:"HTML", iconUrl:"logos:html-5"},
+                {name:"CSS", iconUrl:"logos:css-3"},
+                {name:"TailwindCSS", iconUrl:"logos:tailwindcss-icon"}
+            ]}
+        />
+        <SkillsCard
+            skillTitle="Backend"
+            skills={[
+                {name:"Node.js", iconUrl:"logos:nodejs-icon"},
+                {name:"Express.js", iconUrl:"simple-icons:express"},
+            ]}
+        />
+        <SkillsCard
+            skillTitle="Frameworks & CMS"
+            skills={[
+                {name:"Astro", iconUrl:"devicon:astro"},
+                {name:"WordPress", iconUrl:"skill-icons:wordpress"},
+                {name:"Elementor", iconUrl:"simple-icons:elementor"}
+            ]}
+        />
+        <SkillsCard
+            skillTitle="Design & UI"
+            skills={[
+                {name:"Figma", iconUrl:"logos:figma"},
+            ]}
+        />
+         <SkillsCard
+            skillTitle="Databases"
+            skills={[
+                {name:"MySql", iconUrl:"logos:mysql"},
+                {name:"SQLite", iconUrl:"arcticons:sqlite-editor"},
+            ]}
+        />
+    </div>
+</section>
+
+<!-- <style>      
+       .esconder {
+            opacity: 0;
+            transform: translateY(-50px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+            }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+</style>
+
+<script is:inline src="../js/efect.js"></script> -->

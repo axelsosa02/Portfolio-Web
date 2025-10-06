@@ -1,0 +1,25 @@
+---
+interface Skill {
+  name: string;
+  iconUrl: string;
+}
+
+interface Props {
+  skillTitle?: string;
+  skills?: Skill[];
+}
+
+const { skillTitle = "Habilidades", skills = [] } = Astro.props;
+---
+
+<section class="p-4">
+    <h3 class="text-xl md:text-2xl font-bold text-blue-400/70">{skillTitle}</h3>
+    <ul class="flex flex-col gap-4 mt-2">
+        {skills.map((skill) => (
+        <li class="flex items-center gap-3">
+            <span class="iconify" data-icon={skill.iconUrl} data-width="35" data-height="35"></span>
+            <span class="text-lg md:text-xl">{skill.name}</span>
+        </li>
+        ))}
+    </ul>
+</section>

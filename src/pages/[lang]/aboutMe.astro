@@ -1,0 +1,46 @@
+---
+import Layout from "../../components/layout.astro"
+import Header from "../../components/header.astro"
+import Footer from "../../components/footer.astro"
+import Skills from "../../components/skills.astro"
+import Service from "../../components/service.astro"
+import Education from "../../components/education.astro"
+import es from "../../languajes/es.json"
+import en from "../../languajes/en.json"
+
+export async function getStaticPaths() {
+  return [  
+    { params: { lang: "es" } },
+    { params: { lang: "en" } },
+  ];
+}
+
+const lang = (Astro.params.lang || "es") as "es" | "en";
+
+const languages = { es, en };
+const langData = languages[lang];
+
+const aboutme = langData.aboutme;
+
+---
+
+<Layout lang={lang} titlePage=' | Sobre Mi' , pageDescription="Esta es la pagina principal del sitio">
+    <Header data={langData.header} currentLang={lang}/>
+    <main class="flex flex-col w-full my-32">
+      <section class="mx-auto">
+        <div class="flex flex-col gap-5 p-8 xl:p-0 max-w-5xl">
+          <h2 class="text-blue-600 font-bold text-4xl md:text-5xl">{aboutme.title}</h2>
+          <p class="text-white/70 w-full text-lg md:text-xl  font-semibold">{aboutme.description}</p>
+        </div>
+        <Skills data={langData.skills}/>
+        <Education 
+          title={langData.education.title}
+          sections={langData.education.description}
+        />
+        <Service data={langData.service} />
+      </section>
+    </main>
+    <Footer
+      data={langData.footer} currentLang={lang}
+    />
+</Layout>  

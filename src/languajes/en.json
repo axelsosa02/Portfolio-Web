@@ -1,0 +1,178 @@
+{
+    "header": {
+        "home": "Home",
+        "projects": "Projects",
+        "aboutMe": "About Me",
+        "contact": "Contact",
+        "english" : "English (UK)",
+        "spanish" : "Spanish"
+    },
+    "hero": {
+        "welcome": "Welcome, my name is",
+        "name": "Axel Sosa",
+        "description": "Software developer, passionate about creating efficient, scalable digital solutions with a strong focus on user experience.",
+        "btn1": "Download CV"
+    },
+    "proyectos": {
+        "title": "Latest Projects",
+        "title2": "Projects",
+        "description": "A selection of projects I have worked on, applying best development practices and focusing on building functional and scalable solutions.",
+        "layoutCard": [
+            {
+                "titleProject": "Punto Fútbol",
+                "srcImg": "/puntofutbol.png",
+                "pageUrl": ""
+            },
+             {
+                "titleProject": "Benvenutti Automotores",
+                "srcImg": "/benvenuttiproject.png",
+                "pageUrl": "https://benvenutti-automotores.com/"
+            },
+             {
+                "titleProject": "Benvenutti Automotores",
+                "srcImg": "/portafolioweb.png",
+                "pageUrl": ""
+            }
+        ],
+        "cards" : [
+            {
+                "title" : "Punto Fútbol",
+                "pageUrl" : "",
+                "description" : "A customised e-commerce platform designed for the sale of sports products. The objective was to build a system capable of managing products, clients, and orders, as well as integrating a reliable payment gateway.",
+                "toolTitle" : "Tools and technologies used:",
+                "tools": [
+                    "HTML, CSS, and Vanilla JavaScript for the frontend interface.",
+                    "Node.js for backend development and server-side logic.",
+                    "MySQL as the relational database management system.",
+                    "Mercado Pago for online payment gateway integration."
+                ],
+                "methodologyTitle" : "Methodology and development:",
+                "methodology" : [
+                    "Implementation of a product catalogue with category and sub-category filters.",
+                    "Dynamic shopping cart with real-time updates of quantities and totals.",
+                    "Administration panel allowing centralised management of products, brands, categories, users, and orders."
+                ]
+            },
+            {
+                "title" : "Benvenutti Automotores",
+                "pageUrl" : "",
+                "description" : "A web system focused on the management and display of vehicles. The main goal was to optimise how clients access the car catalogue and to make information management easier for the staff",
+                "toolTitle" : "Tools and technologies used:",
+                "tools": [
+                    "WordPress as the main content management system.",
+                    "Elementor for visual page and template design.",
+                    "JetEngine for the creation and handling of custom fields.",
+                    "Loop Grids for the dynamic display of the car inventory.",
+                    "SmartFilters to manage and filter vehicles."
+                ],
+                "methodologyTitle" : "Methodology and development:",
+                "methodology" : [
+                    "Dynamic fields for flexible vehicle management.",
+                    "Responsive design applied, ensuring accessibility on any device.",
+                    "The result is an intuitive and manageable system that optimises inventory management and enhances the user experience."
+                ]
+            },
+            {
+                "title": "Personal Web Portfolio",
+                "pageUrl": "",
+                "description": "A personal web portfolio designed to showcase my skills, projects, and experience as a software developer. This platform enables visitors to explore my work and get in touch with me easily.",
+                "toolTitle": "Tools and technologies used:",
+                "tools": [
+                    "Astro, a modern framework for building fast and optimised websites.",
+                    "Tailwind CSS, for a sleek, consistent, and fully responsive design.",
+                    "JavaScript, used to add interactivity and dynamic functionality."
+                ],
+                "methodologyTitle": "Methodology and development:",
+                "methodology": [
+                    "Multilingual website, available in both Spanish and English.",
+                    "Responsive design ensuring a seamless experience across mobiles, tablets, and desktops.",
+                    "SEO and performance optimisation, guaranteeing fast loading times and improved visibility in search engines.",
+                    "Clear and well-structured layout, highlighting projects and skills in an intuitive and visually appealing way."
+                ]
+            }
+
+        ]
+    },
+    "skills": {
+        "title": "Skills"
+    },
+    "education": {
+        "title": "Education",
+        "description": [
+            {
+            "universityUrl": "https://www.comercio.edu.ar/",
+            "university": "Escuela Superior de Comercio N° 43",
+            "carrera": "Higher Technician in Software Development",
+            "time": "2021-2025"
+            }
+        ]
+    },
+    "footer": {
+        "description": "Open to new job opportunities and available to join projects or companies that value commitment and dedication.",
+        "number": "+5493482630224",
+        "contact": "Contact Number",
+        "mail": "axeldeveloperweb@gmail.com",
+        "mailContact": "Contact Email",
+        "city": "Reconquista - Santa Fe, Argentina",
+        "locality": "Locality",
+        "links": "Links",
+        "pages": [
+            { "name": "Home" , "path": ""},
+            { "name": "Projects", "path": "/pageProjects" },
+            { "name": "About Me", "path": "/aboutMe" },
+            { "name": "Contact", "path": "/contacto" }
+        ],
+        "redes": "Social Networks",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "copyright": "© Copyright 2025, All rights reserved By Axel Sosa."
+    },
+    "aboutme" : {
+        "title": "About Me",
+        "description": [
+            "A software developer passionate about creating efficient, scalable digital solutions. My focus is on web development, where I combine technical skills with a strong orientation towards user experience."
+        ]
+    },
+    "contacto": {
+        "title": "Contact Me!",
+        "description": "If you have a question, a proposal, or are interested in working with me, don’t hesitate to get in touch. You can find me on my social media or fill in the form and I’ll reply as soon as possible.",        "city" : "Reconquista - Santa Fe, Argentina",
+        "numero" : "+5493482630224",
+        "email" : "axeldeveloperweb@gmail.com",
+        "name" : "First Name",
+        "lastname" : "Last Name",
+        "mail" : "Mail",
+        "message" : "Message",
+        "send" : "Send your message"
+    },
+    "service" : {
+        "title" : "Servicios",
+        "card" : [
+            {
+                "num": "01",
+                "title": "Websites",
+                "description": "Design and development of modern, fast websites fully adaptable to any device, optimised for a smooth user experience."
+            },
+            {                
+                "num": "02",
+                "title": "UI/UX Design",
+                "description": "Layout and design of clean, intuitive and attractive interfaces focused on enhancing user experience and brand visual identity."
+            },
+            {
+                "num": "03",
+                "title": "Performance",
+                "description": "Improvement of speed, technical SEO and best practices to achieve faster loading times and better search engine ranking."
+            },
+            {
+                "num": "04",
+                "title": "API Integration",
+                "description": "Implementation of connections with external services to add advanced features, such as payment systems, third-party platforms or custom tools."
+            },
+            {
+                "num": "05",
+                "title": "Maintenance",
+                "description": "Ongoing support to fix bugs, add new features and keep the project always up to date and secure."
+            }
+
+        ]
+    }
+}

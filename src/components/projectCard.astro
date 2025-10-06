@@ -1,0 +1,36 @@
+---
+interface Section {
+    details?: string[];
+    subtitle?: string;
+}
+
+interface Props{
+    title?: string;
+    title2?: string;
+    description?: string;
+    sections?: Section[];
+}
+
+const {title = "Proyecto sin nombre", description = "Sin descripcion", sections = []} = Astro.props
+---
+
+<div class="flex flex-col justify-center max-w-[1100px] mx-auto p-8">
+    <h2 class="pt-6 text-blue-400 font-bold text-2xl">{title}</h2>
+    <div class="flex-2 text-lg lg:text-xl my-4 text-white/70 flex flex-col justify-center gap-3">
+        <p class="">{description}</p>
+        {
+            sections.map((section) => (
+                <div>
+                    <h2 class="text-blue-300 font-semibold">{section.subtitle}</h2>
+                    <ul>
+                        {
+                            section.details?.map((detail) => (
+                                <li class="ml-10 py-2 text-base text-white/60 lg:text-lg list-disc list-inside">{detail}</li>
+                            ))
+                        }
+                    </ul>
+                </div>
+            ))
+        }
+    </div>
+</div>

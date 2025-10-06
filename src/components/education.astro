@@ -1,0 +1,50 @@
+---
+interface Section{
+    universityUrl: string;
+    university: string;
+    carrera:string;
+    time:string;
+}
+
+interface Props{
+    title?: string;
+    sections: Section[];
+}
+
+const { title, sections = [] } = Astro.props
+---
+<section class="esconder flex flex-col md:flex my-30 items-center xl:items-start md:h-[20rem] justify-center max-w-[1280px] mx-auto" data-threshold="0.8">
+    <h2 class="text-4xl md:text-left font-bold py-6 text-blue-600">{title}</h2>
+    <ul class="flex flex-col justify-center max-w-[900px] w-full ">
+        {
+            sections.map((section) => (
+                <div class="flex gap-2 justify-center mx-6 lg:mx-0 my-6 text-white/80">
+                    <svg class="h-6 w-6 mt-0.5 text-blue-400"  xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mortarboard-fill" viewBox="0 0 16 16">
+                    <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/>
+                    <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/>
+                    </svg>
+                    <div class="flex flex-col gap-1 relative w-full">
+                        <h3 class="text-xl md:text-2xl"><a class="hover:text-blue-500/70 hover:underline transition-all duration-300" href={section.universityUrl} target="_blank" >{section.university}<i class="bi bi-box-arrow-in-up-right ml-2 text-blue-500" ></i></a></h3>
+                        <span class="text-gray-400 md:text-lg">{section.carrera}</span>
+                        <span class="right-0 top-0  text-gray-400 md:text-lg sm:absolute">{section.time}</span>
+                    </div>
+                </div>
+            ))
+        }
+    </ul>
+</section>
+
+<!-- <style>      
+       .esconder {
+            opacity: 0;
+            transform: translateY(-50%);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+            }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+</style>
+
+<script is:inline src="../js/efect.js"></script> -->

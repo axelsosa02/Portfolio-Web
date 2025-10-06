@@ -1,0 +1,28 @@
+---
+import Layout from "../../components/layout.astro"
+import Header from "../../components/header.astro"
+import Hero from "../../components/hero.astro"
+import LayoutCard from "../../components/layoutCard.astro"
+import Skills from "../../components/skills.astro"
+import Education from "../../components/education.astro"
+import Contact from "../../components/contact.astro"
+import Footer from "../../components/footer.astro"
+import en from "../../languajes/en.json"
+---
+
+<Layout lang="en" titlePage=' | Inicio' pageDescription="Esta es la pagina principal del sitio">
+    <Header data={en.header} currentLang="en"/>
+    <Hero data={en.hero}/>
+    <h2 class="text-5xl bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent text-center mt-30 mb-8">{en.proyectos.title}</h2>
+    <LayoutCard layouts={en.proyectos.layoutCard}/>
+    <Skills data={en.skills}/>
+    <Education 
+        title={en.education.title}
+        sections={en.education.description}
+    />
+    <Contact data={en.contacto}/>
+    <Footer
+        data={en.footer}    
+        currentLang="en"
+    />
+</Layout>  

@@ -1,0 +1,89 @@
+---
+//interface Props sirve para definir las propiedades que reciben los componentes
+interface Props {
+    data: {
+        welcome:string;
+        name: string;
+        description: string;
+        btn1: string;
+    }
+}
+
+//se define el tipo de las propiedades que recibe el componente si no se define nada, se asume que no recibe propiedades
+const {data} = Astro.props
+---
+ 
+<section 
+  class="relative flex flex-col justify-center text-center sm:text-left text-white h-screen bg-cover bg-center"
+  style="background-image: url('/bgheroblack.png');"
+>
+  <!-- Overlay (si querés oscurecer la imagen) -->
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <!-- Contenido encima del fondo -->
+  <div class="relative z-10 flex flex-col mx-auto w-full max-w-7xl gap-5 p-5 sm:flex-row justify-between">
+        <div class="order-2 sm:order-none flex flex-col justify-center">
+            <h1 class="text-2xl font-bold md:text-3xl lg:text-4xl">
+                {data.welcome}<br>
+                <span class="text-blue-600 text-5xl font-bold md:text-6xl lg:text-7xl">
+                {data.name}
+                </span>
+            </h1>
+            <!-- <p class="font-bold text-white/80 text-2xl md:text-3xl mt-2 mb-5 lg:text-4xl">
+                {data.role}
+                <span class="block">{data.subrol}</span>
+            </p> -->
+            <p class="text-lg mt-3 text-white/70 md:text-2xl max-w-[750px] leading-relaxed">
+                {data.description}  
+            </p>
+            <div class="flex flex-col mt-10 gap-8 md:flex-row">
+                <!-- <div class="">
+                    <button type="button" class="cursor-pointer text-white bg-gradient-to-r from-blue-500 via-blue-600 to-blue-700 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-lg text-lg md:text-xl px-6 py-4 text-center me-2 mb-2">{data.btn1}</button>
+                </div> -->
+                <div class="flex gap-6 justify-center items-center text-4xl">
+                    <a href="https://www.instagram.com/axelsosa02/" target="_blank" class="hover:text-blue-600 transition-colors duration-300"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.linkedin.com/in/axel-sosa-819bb121a/" target="_blank" class="hover:text-blue-600 transition-colors duration-300"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+     
+    <div class="flex items-center justify-center">
+        <picture>
+            <img class="h-80 sm:h-95 object-cover rounded-2xl" src="/imgportfolio2.jpg" alt="">
+        </picture>
+    </div>
+  </div>
+</section>
+
+<style>
+    h1 {
+        transform: translateX(-800px);
+        opacity: 0;
+        animation: entrar 2s ease forwards;
+    }
+    p {
+        transform: translateX(-1200px);
+        opacity: 0;
+        animation: entrar 2s ease-in-out forwards;
+        animation-delay: .6s;
+    }
+    button {
+        transform: translateX(-1200px);
+        opacity: 0;
+        animation: entrar 2s ease forwards;
+        animation-delay: 1s;
+    }
+    a {
+        transform: translateX(-1200px);
+        opacity: 0;
+        animation: entrar 2s ease-in-out forwards;
+        animation-delay: 1.2s;
+    }
+
+    @keyframes entrar {
+        to{
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+</style>

@@ -1,0 +1,107 @@
+---
+interface Pages {
+    name:String;
+}
+
+interface Props {
+    data: {
+        description: string;
+        number: string;
+        contact: string;
+        mail: string;
+        mailContact: string;
+        city: string;
+        locality: string;
+        links:string;
+        pages: { name: string; path: string }[];
+        redes:string;
+        instagram:string;
+        linkedin:string;
+        copyright:string;
+    }
+    currentLang: "es" | "en";
+}
+
+const {data, currentLang} = Astro.props
+---
+
+<footer class="mt-8 bg-black pt-9">
+  <div class="mx-auto w-full max-w-[1166px] px-4 xl:px-0">
+    <div class="flex flex-col justify-between gap-4 lg:flex-row">
+      <div class=" lg:w-[316px]">
+        <p class="text-[18px] font-medium text-white">
+          <h1 class="text-white font-extrabold text-center lg:text-left">
+            <span class="text-blue-600">AXEL</span>DEV
+          </h1>
+        </p>
+        <p class="mt-[18px] mx-auto text-lg font-normal text-center md:text-xl max-w-[500px] lg:text-left text-white/[80%]">{data.description}</p>
+      </div>
+      <div class="flex flex-col mx-auto md:flex-row lg:flex-col lg:gap-0 gap-4">
+        <div class="mt-[23px] flex">
+          <div class="flex h-[38px] w-[38px] items-center justify-center rounded-[75%]">
+            <i class="bi bi-telephone-inbound text-white"></i>
+          </div>
+          <div class="ml-2">
+            <a href="tel:+5493482630224" class="font-Inter text-[14px] text-white  hover:text-blue-600 transition-all duration-200 font-normal hover:font-semibold">{data.number}</a>
+            <p class="font-Inter text-[12px] font-medium text-white">{data.contact}</p>
+          </div>
+        </div>
+        <div class="mt-[23px] flex">
+          <div class="flex h-[38px] w-[38px] items-center justify-center rounded-[75%]">
+            <i class="bi bi-envelope text-white"></i>
+          </div>
+          <div class="ml-2">
+            <a href="mailto:axeldeveloperweb@gmail.com" class="font-Inter text-[14px] text-[#fff] hover:text-blue-600 font-normal hover:font-semibold transition-all duration-200">{data.mail}</a>
+            <p class="font-Inter text-[12px] font-medium text-[#fff]">{data.mailContact}</p>
+          </div>
+        </div>
+        <div class="mt-[23px] flex">
+          <div class="flex h-[38px] w-[38px] items-center justify-center rounded-[75%]">
+            <i class="bi bi-geo-alt text-white"></i>
+          </div>
+          <div class="ml-2">
+            <a href="" class="font-Inter text-[14px] hover:font-semibold font-medium text-[#fff]  hover:text-blue-600 transition-all duration-200">{data.city}</a>
+            <p class="font-Inter text-[12px] font-medium text-white">{data.locality}</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6 flex w-full justify-between text-white max-w-[350px] mx-auto md:mt-0 md:max-w-[341px]">
+        <div class="">
+          <p class="text-deutziawhite font-inter text-[18px] font-medium leading-normal">{data.links}</p>
+          <ul>
+            {
+              data.pages.map((page => (
+                <li class="mt-[15px] hover:scale-110 hover:text-blue-600 transition-all duration-200">
+                  <a href={`/${currentLang}${page.path}`}>{page.name}</a>
+                </li>
+              )))
+            }
+          </ul>
+        </div>
+        <div class="">
+          <p class="text-deutziawhite font-inter text-[18px] font-medium leading-normal">{data.redes}</p>
+          <ul>
+            <li class="mt-[15px]">
+              <a class="flex gap-3 hover:scale-110 hover:text-blue-600 transition-all duration-200" href="https://www.instagram.com/axelsosa02/" target="_blank">
+                <i class="bi bi-instagram"></i>
+                <span>{data.instagram}</span>
+              </a>
+            </li>
+            <li class="mt-[15px]">
+              <a class="flex gap-3 hover:scale-110 hover:text-blue-600 transition-all duration-200" href="https://www.linkedin.com/in/axel-sosa-819bb121a/" target="_blank">
+                <i class="bi bi-linkedin"></i>
+                <span>{data.linkedin}</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <hr class="mt-[30px] text-white" />
+    <div class="flex items-center justify-center pb-8 pt-[9px] md:py-8">
+      <p class="text-sm font-normal text-white md:text-base">
+        {data.copyright}
+      </p>
+    </div>
+  </div>
+</footer>

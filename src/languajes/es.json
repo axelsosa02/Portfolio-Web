@@ -1,0 +1,180 @@
+{
+    "header" : {
+        "home" : "Inicio",
+        "projects" : "Proyectos",
+        "aboutMe" : "Sobre Mi",
+        "contact" : "Contacto",
+        "english" : "Inglés (UK)",
+        "spanish" : "Español"
+    },
+    "hero" : {
+        "welcome" : "Bienvenido, mi nombre es",
+        "name" : "Axel Sosa",
+        "description" : "Desarrollador de software, me apasiona crear soluciones digitales eficientes, escalables y orientadas a la experiencia del usuario.",
+        "btn1": "Descargar CV"
+    },
+    "proyectos" : {
+        "title" : "ÚLTIMOS PROYECTOS",
+        "title2": "Proyectos",
+        "description" : "Una selección de proyectos en los que he trabajado, aplicando buenas prácticas de desarrollo y enfocándome en crear soluciones funcionales y escalables.",
+        "layoutCard": [
+            {
+                "titleProject": "Punto Fútbol",
+                "srcImg": "/puntofutbol.png",
+                "pageUrl": ""
+            },
+             {
+                "titleProject": "Benvenutti Automotores",
+                "srcImg": "/benvenuttiproject.png",
+                "pageUrl": "https://benvenutti-automotores.com/"
+            },
+             {
+                "titleProject": "Benvenutti Automotores",
+                "srcImg": "/portafolioweb.png",
+                "pageUrl": ""
+            }
+
+        ],
+        "cards" : [
+            {
+                "title" : "Punto Fútbol",
+                "description" : "Una plataforma de comercio electrónico personalizada, destinada a la venta de productos deportivos. El objetivo fue construir un sistema que permitiera gestionar productos, clientes y pedidos, además de integrar un mecanismo de pago confiable.",
+                "toolTitle" : "Herramientas y tecnologías empleadas:",
+                "tools": [
+                    "HTML, CSS y Vanilla JavaScript para la interfaz en el frontend.",
+                    "Node.js para el desarrollo del backend y la lógica del servidor.",
+                    "MySQL como sistema de gestión de base de datos relacional.",
+                    "Mercado Pago para la integración de pasarela de pagos online."
+                ],
+                "methodologyTitle": "Metodología y desarrollo:",
+                "methodology": [
+                    "Implementación de un catálogo de productos con filtros por categorías y subcategorías.",
+                    "Carrito de compras dinámico, con actualización en tiempo real de cantidades y totales.",
+                    "Panel de administración que permite gestionar productos, marcas, categorías, usuarios y pedidos de manera centralizada."
+                ]
+            },
+            {
+                "title" : "Benvenutti Automotores",
+                "pageUrl" : "https://benvenutti-automotores.com/",
+                "description" : "Un sistema web orientado a la gestión y visualización de vehículos. El objetivo principal fue optimizar la forma en que los clientes acceden al catálogo de autos y facilitar la administración de la información por parte del personal.",
+                "toolTitle" : "Herramientas y tecnologías empleadas:",
+                "tools": [
+                    "WordPress como gestor de contenidos principal.",
+                    "Elementor para el diseño visual de páginas y plantillas.",
+                    "JetEngine para la creación y manejo de campos personalizados.",
+                    "Loop Grids para la visualización dinámica del inventario de autos.",
+                    "SmartFilters para gestionar y filtrar los vehículos."
+                ],
+                "methodologyTitle": "Metodología y desarrollo:",
+                "methodology": [
+                    "Campos dinámicos para gestionar los vehículos de manera flexible.",
+                    "Se aplicó un diseño responsive, garantizando la accesibilidad desde cualquier dispositivo.",
+                    "El resultado es un sistema intuitivo y administrable, que optimiza la gestión del inventario y mejora la experiencia del usuario."
+                ]
+            },
+            {
+                "title": "Portafolio Web Personal",
+                "pageUrl": "",
+                "description": "Un portafolio web personal diseñado para presentar mis habilidades, proyectos y experiencia como desarrollador de software. La plataforma permite a los visitantes explorar mi trabajo y ponerse en contacto conmigo de manera sencilla.",
+                "toolTitle": "Herramientas y tecnologías empleadas:",
+                "tools": [
+                    "Astro, framework moderno para crear sitios web rápidos y optimizados.",
+                    "Tailwind CSS, para un diseño atractivo, consistente y totalmente responsivo.",
+                    "JavaScript, utilizado para interactividad y funcionalidades dinámicas."
+                ],
+                "methodologyTitle": "Metodología y desarrollo:",
+                "methodology": [
+                    "Sitio multilenguaje, disponible en español e inglés.",
+                    "Diseño responsive que garantiza una experiencia fluida en móviles, tablets y ordenadores.",
+                    "Optimización SEO y de rendimiento, asegurando tiempos de carga rápidos y mejor visibilidad en buscadores.",
+                    "Estructura clara y organizada, destacando proyectos y habilidades de manera intuitiva y visualmente atractiva."
+                ]
+            }
+
+        ]
+    },
+    "skills": {
+        "title" : "Habilidades"
+    },
+    "education" : {
+        "title" : "Educación",
+        "description" : [
+            {
+                "universityUrl" : "https://www.comercio.edu.ar/",
+                "university" : "Escuela Superior de Comercio N° 43",
+                "carrera" : "Técnico Superior en Desarrollo de Software",
+                "time": "2021-2025"
+            }
+            
+        ]
+    },
+    "footer": {
+        "description": "Abierto a nuevas oportunidades laborales y disponible para sumarme a proyectos o empresas que busquen compromiso y dedicación.",
+        "number": "+5493482630224",
+        "contact" : "Número de Contacto",
+        "mail" : "axeldeveloperweb@gmail.com",
+        "mailContact": "Email de Contacto",
+        "city": "Reconquista - Santa Fe, Argentina",
+        "locality": "Localidad",
+        "links": "Enlaces",
+        "pages": [
+            {"name" : "Inicio", "path": "" },
+            {"name" : "Proyectos", "path": "/pageProjects"},
+            {"name" : "Sobre Mi", "path": "/aboutMe"},
+            {"name" : "Contacto", "path": "/contacto"}
+        ],
+        "redes" : "Redes Sociales",
+        "instagram": "Instagram",
+        "linkedin": "Linkedin",
+        "copyright": "© Copyright 2025, Todos los derechos reservados By Axel Sosa."
+    },
+    "aboutme": {
+        "title" : "Sobre Mi",
+        "description" : [
+            "Un desarrollador de software apasionado por la creación de soluciones digitales eficientes y escalables. Mi enfoque se centra en el desarrollo web, donde combino habilidades técnicas con una fuerte orientación hacia la experiencia del usuario."
+        ]
+    },
+    "contacto": {
+        "title" : "Contáctame!",
+        "description" : "Si tienes una consulta, una propuesta o te interesa trabajar conmigo, no dudes en contactarme. Puedes encontrarme en mis redes sociales o completar el formulario y te responderé a la brevedad.",
+        "city" : "Reconquista - Santa Fe, Argentina",
+        "numero" : "+5493482630224",
+        "email" : "axeldeveloperweb@gmail.com",
+        "name" : "Nombre",
+        "lastname" : "Apellido",
+        "mail" : "Email",
+        "message" : "Mensaje",
+        "send" : "Envía tu mensaje"
+    },
+    "service" : {
+        "title" : "Servicios",
+        "card" : [
+            {
+                "num": "01",
+                "title": "Sitios Web",
+                "description": "Diseño y desarrollo de sitios web modernos, rápidos y totalmente adaptables a cualquier dispositivo, optimizados para una experiencia de usuario fluida."
+            },
+            {                
+                "num": "02",
+                "title": "Diseño UI/UX",
+                "description": "Maquetación y diseño de interfaces limpias, intuitivas y atractivas, enfocadas en mejorar la experiencia del usuario y la identidad visual de la marca."
+            },
+            {
+                "num": "03",
+                "title": "Rendimiento",
+                "description": "Mejora de velocidad, SEO técnico y buenas prácticas para lograr tiempos de carga más rápidos y mejor posicionamiento en buscadores."
+            },
+            {
+                "num": "04",
+                "title": "Integración de APIs",
+                "description": "Implementación de conexiones con servicios externos para añadir funcionalidades avanzadas, como sistemas de pago, plataformas de terceros o herramientas personalizadas."
+            },
+            {
+                "num": "03",
+                "title": "Mantenimiento",
+                "description": "Soporte continuo para corregir errores, agregar nuevas características y mantener el proyecto siempre actualizado y seguro."
+            }
+        ]
+    }
+
+}

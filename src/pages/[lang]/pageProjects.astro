@@ -1,0 +1,57 @@
+---
+import Layout from "../../components/layout.astro"
+import Header from "../../components/header.astro"
+import LayoutCard from "../../components/layoutCard.astro"
+import ProjectCard from "../../components/projectCard.astro"
+import Footer from "../../components/footer.astro"
+import es from "../../languajes/es.json"
+import en from "../../languajes/en.json"
+
+export async function getStaticPaths() {
+  return [  
+    { params: { lang: "es" } },
+    { params: { lang: "en" } },
+  ];
+}
+
+const lang = (Astro.params.lang || "es") as "es" | "en";
+
+const languages = { es, en };
+const langData = languages[lang];
+
+const proyectos = langData.proyectos;
+---
+
+<Layout lang={lang} titlePage=' | Proyectos' , pageDescription="Esta es la pagina principal del sitio">
+    <Header data={langData.header} currentLang={lang}/>
+    <main class="flex flex-col w-full my-32">
+      <section class="mx-auto">
+        <div class="flex flex-col gap-5 p-8 max-w-4xl">
+          <h2 class="text-blue-600 font-bold text-4xl md:text-5xl">{proyectos.title2}</h2>
+          <p class="text-white/70 text-lg font-semibold">{proyectos.description}</p>
+        </div>
+        <p></p>
+        {langData.proyectos.cards.map((project, i) => (
+          <>
+            <!-- Imagen del proyecto -->
+            <LayoutCard layouts={[langData.proyectos.layoutCard[i]]} />
+            <!-- Info del proyecto -->
+            <ProjectCard
+              title={project.title}
+              description={project.description}
+              sections={[
+                  {
+                      subtitle: project.toolTitle,
+                      details: project.tools
+                  }
+              ]}
+            />
+          </>
+        ))} 
+      </section>
+    </main>
+    <Footer
+      data={langData.footer}
+      currentLang={lang}
+    />
+</Layout>  

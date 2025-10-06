@@ -1,0 +1,47 @@
+---
+interface layoutCard {
+    titleProject: string;
+    srcImg: string;
+    pageUrl: string;
+}
+interface Props {
+    layouts: layoutCard[];
+}
+
+const {layouts = [] } = Astro.props
+---
+         
+
+<section class="esconder w-full max-w-[1200px] mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-5" data-threshold="0.4">
+  {
+    layouts.map((layout, i) => (
+        <a 
+            href={layout.pageUrl}
+            target="_blank"
+            class={`relative group rounded-xl overflow-hidden ${i === 0 ? "md:col-span-2" : ""}`}
+        >
+        <img 
+            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" 
+            src={layout.srcImg} 
+            alt={layout.titleProject} 
+        />
+        <span class="absolute inset-0 bg-blue-800/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+        </a>
+    ))
+  }
+</section>
+
+<style>      
+       .esconder {
+            opacity: 0;
+            transform: translateX(-50%);
+            transition: opacity 1.5s ease-out, transform 1.5s ease-out;
+            }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+</style>
+
+<script is:inline src="../js/efect.js"></script>

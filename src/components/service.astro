@@ -1,0 +1,32 @@
+---
+interface Content {
+    num?:string;
+    title?:string;
+    description?:string;
+}
+interface Props {
+    data:{
+        title?:string;
+        card:Content[];
+    }
+}
+
+const {data} = Astro.props;
+---
+
+<section class="text-white flex flex-col gap-8 md:gap-10 lg:gap-12 justify-center items-center xl:items-start max-w-[1280px] w-full p-4">
+    <h2 class="text-4xl lg:text-5xl font-bold text-blue-600">Service</h2>
+    {
+        data.card.map((content => (
+            <div class="flex justify-between w-full gap-6 lg:gap-12 p-4">
+                <div>
+                    <h2 class="text-4xl md:text-6xl lg:text-7xl xl:text-8xl lg:px-8 font-bold">{content.num}</h2>
+                </div>
+                <div class="border-b-1 border-blue-500 flex flex-col gap-4 lg:gap-8 w-full">
+                    <h3 class="text-3xl md:text-5xl lg:text-6xl xl:text-7xl text-blue-600 font-medium">{content.title}</h3>
+                    <p class="max-w-[800px] md:text-lg lg:text-xl xl:text-2xl pb-4 lg:pb-8">{content.description}</p>
+                </div>
+            </div>
+        )))
+    }
+</section>

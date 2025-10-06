@@ -1,0 +1,66 @@
+---
+interface Props {
+    data: {
+        title: string;
+        description: string;
+        city: string;
+        numero: string;
+        email: string;
+        name: string;
+        lastname: string;
+        mail: string;
+        message: string;
+        send: string;
+    }
+}
+
+const {data} = Astro.props
+---
+
+<section class="relative py-3 bg-cover" style="background-image: url('');">
+    <!-- <div class="absolute inset-0 bg-black/40"></div> -->
+    <section class="relative z-10 flex flex-col gap-25 justify-between my-32 text-white/70 px-6 max-w-[1280px] md:flex-row mx-auto" >
+        <div class="flex flex-col gap-8">
+            <h2 class="text-4xl xl:text-5xl font-bold text-blue-600">{data.title}</h2>
+            <p class="text-lg md:text-xl max-w-4xl">{data.description}</p>
+            <div class="flex flex-col gap-6 text-lg xl:text-xl">
+                <div class="flex gap-2 items-center">
+                    <i class="bi bi-geo-alt"></i>
+                    <span class="">{data.city}</span>
+                </div>
+                <div class="flex gap-2 items-center">
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+5493482630224" class="hover:scale-105 hover:text-blue-600 transition-all duration-300">{data.numero}</a>
+                </div>
+                <div class="flex gap-2 items-center">
+                    <i class="bi bi-envelope-at"></i>
+                    <a href="mailto:axeldeveloperweb@gmail.com" class="hover:scale-105 hover:text-blue-600 transition-all duration-300">{data.email}</a>
+                </div>
+            </div>
+        </div>
+        <div class="w-full max-w-3xl">
+            <form action="https://formsubmit.co/axeldeveloperweb@gmail.com" method="POST" class="flex flex-col gap-6">
+                <div class=" flex gap-4 md:gap-8">
+                    <div class="w-full flex flex-col gap-2">
+                        <label for="" class="font-bold text-blue-600">{data.name}</label>
+                        <input class=" rounded-xs p-2 focus:outline-0 border-b-1 border-blue-300/30" type="text" name="name" id="">
+                    </div>
+                    <div class="w-full flex flex-col gap-2">
+                        <label for="" class=" font-bold text-blue-600" >{data.lastname}</label>
+                        <input class=" rounded-xs p-2  focus:outline-0 border-b-1 border-blue-300/30" type="text" name="lastname" id="">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for=""class=" font-bold text-blue-600">{data.mail}</label>
+                    <input class=" rounded-xs p-2 focus:outline-0 border-b-1 border-blue-300/30" type="email" name="email" id="">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for=""class=" font-bold text-blue-600">{data.message}</label>
+                    <textarea class="rounded-xs p-2 border-1 focus:outline-0 border-blue-300/30 min-h-[150px] max-h-[250px] resize-y" name="message" id=""></textarea>
+                </div>
+                <button class="p-3 border-1 text-lg font-bold text-blue-600  border-blue-600 cursor-pointer hover:text-white hover:bg-blue-600 transition-colors duration-400 ease-in" type="submit">{data.send}</button>
+            </form>
+        </div>
+    </section>
+</section>
+
